@@ -1,4 +1,4 @@
-# Research Scenario (Draft 1): Takso as a Structured Knowledge Base for Understanding Human Values
+# Research Scenario (Draft 2): Takso as a Structured Knowledge Base for Understanding Human Values
 
 *Internal discussion document — for sharpening the research question with colleagues, not a finalised proposal.*
 
@@ -44,61 +44,80 @@ behaviour or values.
 > data and metadata), how much more accurate is it at understanding human values
 > when answering questions, compared with a general LLM operating on its own?
 
-## 4. Why this matters (working rationale)
+## 4. Human values framework (working)
 
-- If Takso's structural grounding in evolutionary/behavioural patterns gives it
-  a genuine advantage in value-accuracy over general LLMs, this is a testable,
-  differentiating claim for Takso — not just a data-volume argument, but a
-  data-*structure* argument.
-- It would also bear on how Takso should evolve: is the advantage coming from
-  volume of narrative data, from the consistency/coherence of the schema, or
-  from the combination of both?
+Takso's five top-level outcome domains (Cultural, Social, Economic,
+Environmental, Governance) act as a public policy grouping mechanism — the
+success or failure of a policy in a domain is understood by how well it
+matched the values of the community of interest the policy was aimed at.
+
+Underneath that grouping, values themselves sit on **positive–negative
+continua**, with each continuum spanning related aspects rather than being a
+single term. Working examples:
+
+- Participation, engagement and democracy
+- Tolerance, compassion and inclusion
+- Freedom, justice and equality
+- Peace, safety and security
+- Health, wellbeing and vitality
+- Creativity, imagination and innovation
+- Love and respect for the environment
+
+These values manifest through several layers:
+- **Identities, knowledge, beliefs, values, attitudes and understanding**
+- **Way of life** — customs, codes and manners, dress, cuisine, language, arts,
+  technology, religion and rituals
+- **Norms and regulations of behaviour** — traditions and institutions
+
+This framework matters methodologically because it gives the research a way to
+decompose "accuracy in understanding human values" into testable components,
+rather than treating it as one undifferentiated construct. A candidate
+approach: test accuracy per continuum, and/or per manifestation layer, rather
+than only at the level of the five top-level domains.
 
 ## 5. Open methodological questions — for the group
 
-This is the part most needing colleague input before the question can be
-operationalised into a study design.
+**5.1 Establishing testability is itself a core research task.**
+Before comparative accuracy can be measured, the group needs to define what
+"accurate understanding of human values" would look like operationally — this
+is not a preliminary detail but one of the central pieces of work the research
+needs to produce. Candidate directions to discuss:
+- Expert panel scoring of responses against the values framework in Section 4.
+- Comparison against documented outcomes already recorded in Takso.
+- Existing values-measurement literature (e.g. Schwartz values theory) as a
+  cross-check or scaffold for the framework above.
 
-**5.1 What does "accuracy in understanding human values" mean, in a testable sense?**
-Options to consider and discuss:
-- **Expert panel scoring** — human judges (which expertise? cultural policy,
-  psychology, ethics?) rate responses from Takso vs a general LLM against a
-  rubric.
-- **Comparison against documented outcomes** — where Takso already holds
-  recorded, real-world outcome data, test whether its answers align with what
-  actually happened/was valued in that recorded activity.
-- **Other approaches** — e.g. inter-rater reliability studies, value-alignment
-  frameworks from existing literature (Schwartz values theory, etc.), or a
-  hybrid.
+**5.2 Comparison scope.**
+Rather than nominating specific models at this stage, the comparison will
+consider two broad categories:
+- **Frontier models** (leading proprietary/closed-weight systems)
+- **Open-weight models**
+Specific models within each category to be selected once the study design and
+question set are settled — keeping the framing durable as the model landscape
+shifts.
 
-**5.2 What counts as a "general LLM" comparison?**
-- Named specific models (GPT, Claude, Gemini, etc.), acknowledging each has its
-  own training data and behaviour, or
-- A generic framing that doesn't tie the claim to any one vendor's current model
-  (more durable, but less concrete to test).
-- This affects reproducibility and how the claim ages as models change.
+**5.3 Unit of comparison.**
+Same question posed to Takso (with its corpus) vs the same question posed to a
+general LLM with no Takso data — controlling for prompt, framing, and context
+window. Needs a representative question set, likely drawn from real Takso use
+cases and mapped against the values framework in Section 4.
 
-**5.3 What's the unit of comparison?**
-- Same question posed to Takso (with its corpus) vs the same question posed to
-  a general LLM with no Takso data — controlling for prompt, framing, and
-  context window.
-- Need to define a representative question set — likely values-laden planning
-  or outcome-interpretation questions drawn from real Takso use cases.
+**5.4 Scoping of "human values" in the test.**
+Does Takso answer more accurately within its own outcome domains specifically,
+or is the claim broader — general human values understanding, not limited to
+the domains it was designed to track? The framework in Section 4 gives a
+structure for testing both readings.
 
-**5.4 What's "human values" scoped to, here?**
-- Takso's own outcome domains (Cultural, Social, Economic, Environmental,
-  Governance) give one possible scoping — i.e. does Takso answer more
-  accurately *within its own domain* of outcomes, or is the claim broader
-  (general human values, not just outcomes it was designed to track)?
-
-**5.5 Data and ethics considerations (flagging early)**
-- Using real organisational/activity narrative data raises consent and privacy
-  questions — need to check what's usable for a study vs what would need
-  de-identification or synthetic equivalents.
+**5.5 Data and licensing.**
+Takso data for this research can be used as **anonymised data** — it is the
+structure and connected metadata, not the identifying content, that carries
+the research value. The existing licence permits anonymised aggregation and
+analysis, which resolves most of the consent/privacy exposure for using real
+activity narrative data in the study.
 
 ## 6. Suggested next step
 
 Circulate this draft to the group as-is, gather reactions to the open questions
-in Section 5 rather than trying to answer them solo, then converge on a scoped
-pilot design once there's rough agreement on evaluation method and comparison
-scope.
+in Section 5 (with Section 4's values framework as a shared reference point),
+then converge on a scoped pilot design once there's rough agreement on
+evaluation method and question-set design.

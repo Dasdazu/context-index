@@ -7,7 +7,7 @@ Research activity connected to John's work at CDN/Takso — currently: drafting 
 first research scenario for research colleagues.
 
 ## Current state
-- Draft 1 complete: "Takso as a Structured Knowledge Base for Understanding
+- Draft 2 complete: "Takso as a Structured Knowledge Base for Understanding
   Human Values" — internal discussion doc for research colleagues.
   See research/takso-research-scenario-draft.md.
 
@@ -23,21 +23,39 @@ distinct from a general LLM's uncontrolled mix of published-text training data.
 accurate is it at understanding human values when answering questions, versus
 a general LLM alone?
 
-**Status of key methodology decisions (as of Draft 1):**
+**Human values framework (Section 4 of draft):**
+- Five top-level outcome domains (Cultural, Social, Economic, Environmental,
+  Governance) act as the public policy grouping mechanism — policy
+  success/failure judged by fit with the values of the community of interest.
+- Underneath: values sit on positive–negative continua (not single terms),
+  e.g. participation/engagement/democracy; tolerance/compassion/inclusion;
+  freedom/justice/equality; peace/safety/security; health/wellbeing/vitality;
+  creativity/imagination/innovation; love and respect for the environment.
+- These manifest through: identities/knowledge/beliefs/values/attitudes/
+  understanding; way of life (customs, dress, cuisine, language, arts,
+  technology, religion, rituals); norms, regulations, traditions, institutions.
+- Methodological role: decomposes "accuracy in understanding human values"
+  into testable components (per continuum and/or per manifestation layer)
+  rather than one undifferentiated construct.
+
+**Status of key methodology decisions (as of Draft 2):**
 - Document purpose: internal discussion doc, meant to sharpen the question —
   not a finalised proposal.
-- Evaluation method (how to judge "accuracy in understanding human values"):
-  UNDECIDED — options floated are expert panel scoring vs comparison against
-  documented outcomes vs other frameworks (e.g. Schwartz values theory).
-  Left open for colleague input.
-- Comparison scope (which/how many general LLMs): UNDECIDED — left open for
-  colleagues to weigh in (named models vs generic "general LLM" framing).
-- Possible scoping to Takso's own outcome domains (Cultural, Social, Economic,
-  Environmental, Governance) vs a broader human-values claim — raised as an
-  open question, not resolved.
-- Ethics/data: using real org narrative data raises consent/privacy questions;
-  flagged, not yet addressed.
+- Establishing testability is now framed as a core research task in itself,
+  not a preliminary detail — still undecided which evaluation approach
+  (expert panel, comparison to documented outcomes, existing values literature
+  e.g. Schwartz) will be used.
+- Comparison scope: no specific models nominated yet — framed as two broad
+  categories, "frontier" (closed-weight) vs "open-weight" models. Specific
+  models to be chosen once study design and question set are settled.
+- Data: Takso data usable as anonymised data for this research — licence
+  permits anonymised aggregation and analysis; structure/metadata carries the
+  research value, not identifying content. Resolves most consent/privacy
+  exposure.
+- Scoping question (own outcome domains vs broader human-values claim) still
+  open, but Section 4's framework now gives it a structure to test against.
 
 ## Open items
-- Awaiting colleague feedback on Section 5 of the draft (evaluation method,
-  comparison scope, values-scoping, ethics) before converging on a pilot design.
+- Awaiting colleague feedback on Section 5 of the draft (testability/
+  evaluation method, question-set design, domain-scoping) before converging
+  on a pilot design.
