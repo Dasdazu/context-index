@@ -7,7 +7,7 @@ Research activity connected to John's work at CDN/Takso — currently: drafting 
 first research scenario for research colleagues.
 
 ## Current state
-- Draft 3 complete: "Takso as a Structured Knowledge Base for Understanding
+- Draft 4 complete: "Takso as a Structured Knowledge Base for Understanding
   Human Values" — internal discussion doc for research colleagues.
   See research/takso-research-scenario-draft.md.
 
@@ -38,7 +38,7 @@ a general LLM alone?
   into testable components (per continuum and/or per manifestation layer)
   rather than one undifferentiated construct.
 
-**Status of key methodology decisions (as of Draft 3):**
+**Status of key methodology decisions (as of Draft 4):**
 - Document purpose: internal discussion doc, meant to sharpen the question —
   not a finalised proposal.
 - Establishing testability is now framed as a core research task in itself,

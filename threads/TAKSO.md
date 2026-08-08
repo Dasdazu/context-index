@@ -7,6 +7,16 @@ Takso is an outcomes-planning SaaS platform built under the Cultural Development
 Network (CDN), serving cultural producers, councils, and government agencies.
 John is central to both the technical build and the policy/conceptual foundations.
 
+## The core problem Takso solves
+Inputs (resources committed) and outputs (products/activities delivered) are
+comparatively easy to measure — a basic ROI view of "something happened."
+What's missing is whether anything actually changed for the intended
+beneficiary: the outcome, and the impact that outcome represents at scale.
+Outcomes and impact are qualitative and value-laden, so far harder to capture
+than input/output counts. Takso's core design — recording the whole narrative
+of an activity against the 22-outcome schema — exists specifically to make
+outcome and impact as trackable as input and output already are.
+
 ## Current state
 - Outcome schema: 22 measurable public policy outcomes across 5 domains
   (Cultural, Social, Economic, Environmental, Governance), with a 6th Social
