@@ -9,7 +9,8 @@ first research scenario for research colleagues.
 ## Current state
 - Draft 4 complete: "Takso as a Structured Knowledge Base for Understanding
   Human Values" — internal discussion doc for research colleagues.
-  See research/takso-research-scenario-draft.md.
+  Available as research/takso-research-scenario-draft.md and
+  research/takso-research-scenario-draft.docx (for circulation).
 
 ## Research scenario — working notes
 

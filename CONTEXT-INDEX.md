@@ -15,7 +15,7 @@ Last updated: 2026-08-09
 | Takso SaaS build | [threads/TAKSO.md](threads/TAKSO.md) | Active | PIPE concept + 22-outcome schema in development; see file for build state |
 | University Capstone (cyber security) | [threads/CAPSTONE.md](threads/CAPSTONE.md) | Active | Two groups briefed on PIPE — identity/data architecture (Grp 1), crypto integrity/access control (Grp 2); ~6 weeks remaining |
 | Industry Training Course | [threads/INDUSTRY-TRAINING.md](threads/INDUSTRY-TRAINING.md) | Placeholder | Not yet populated |
-| Research | [threads/RESEARCH.md](threads/RESEARCH.md) | Active | Drafting first research scenario for colleagues |
+| Research | [threads/RESEARCH.md](threads/RESEARCH.md) | Active | Draft 4 of "Takso as a Structured Knowledge Base for Understanding Human Values" complete (.md + .docx); circulating to colleagues next |
 
 ---
 
