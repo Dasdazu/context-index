@@ -1,4 +1,4 @@
-# Research Scenario (Draft 2): Takso as a Structured Knowledge Base for Understanding Human Values
+# Research Scenario (Draft 3): Takso as a Structured Knowledge Base for Understanding Human Values
 
 *Internal discussion document — for sharpening the research question with colleagues, not a finalised proposal.*
 
@@ -88,13 +88,13 @@ needs to produce. Candidate directions to discuss:
   cross-check or scaffold for the framework above.
 
 **5.2 Comparison scope.**
-Rather than nominating specific models at this stage, the comparison will
-consider two broad categories:
-- **Frontier models** (leading proprietary/closed-weight systems)
-- **Open-weight models**
-Specific models within each category to be selected once the study design and
-question set are settled — keeping the framing durable as the model landscape
-shifts.
+The comparison is Takso vs general LLM — not a contest between different
+classes of general LLM. "General LLM" here is treated as a single category
+that includes any model tested, whether frontier (leading proprietary/
+closed-weight) or open-weight. No specific models are nominated at this
+stage; selection happens once the study design and question set are settled,
+and can draw from either category on equal footing — keeping the framing
+durable as the model landscape shifts.
 
 **5.3 Unit of comparison.**
 Same question posed to Takso (with its corpus) vs the same question posed to a

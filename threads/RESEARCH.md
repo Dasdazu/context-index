@@ -7,7 +7,7 @@ Research activity connected to John's work at CDN/Takso — currently: drafting 
 first research scenario for research colleagues.
 
 ## Current state
-- Draft 2 complete: "Takso as a Structured Knowledge Base for Understanding
+- Draft 3 complete: "Takso as a Structured Knowledge Base for Understanding
   Human Values" — internal discussion doc for research colleagues.
   See research/takso-research-scenario-draft.md.
 
@@ -38,16 +38,17 @@ a general LLM alone?
   into testable components (per continuum and/or per manifestation layer)
   rather than one undifferentiated construct.
 
-**Status of key methodology decisions (as of Draft 2):**
+**Status of key methodology decisions (as of Draft 3):**
 - Document purpose: internal discussion doc, meant to sharpen the question —
   not a finalised proposal.
 - Establishing testability is now framed as a core research task in itself,
   not a preliminary detail — still undecided which evaluation approach
   (expert panel, comparison to documented outcomes, existing values literature
   e.g. Schwartz) will be used.
-- Comparison scope: no specific models nominated yet — framed as two broad
-  categories, "frontier" (closed-weight) vs "open-weight" models. Specific
-  models to be chosen once study design and question set are settled.
+- Comparison scope: Takso vs general LLM — NOT frontier vs open-weight as a
+  contest. "General LLM" is one category covering any model tested, frontier
+  or open-weight, on equal footing. No specific models nominated yet; chosen
+  once study design and question set are settled.
 - Data: Takso data usable as anonymised data for this research — licence
   permits anonymised aggregation and analysis; structure/metadata carries the
   research value, not identifying content. Resolves most consent/privacy
